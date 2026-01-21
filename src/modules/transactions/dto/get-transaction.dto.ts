@@ -1,0 +1,17 @@
+import { IsOptional, IsNumber, IsDateString } from 'class-validator';
+
+export class GetTransactionDto {
+  @IsNumber()
+  userId: number;
+
+  @IsNumber()
+  fundId: number;
+
+  @IsOptional()
+  @IsDateString()
+  startDate?: string;
+
+  @IsOptional()
+  @IsDateString()
+  endDate?: string;
+}
